@@ -1,0 +1,11 @@
+torch
+torchvision
+transformers
+scikit-learn
+pandas
+numpy
+pillow
+matplotlib
+tqdm
+kagglehub
+imagehash

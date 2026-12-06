@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+DataSet/
+dataset_ready/
+olive-s leaf-4C/
+features/
+models/
+outputs/
+data/splits*.csv
+*.npz
+*.pt
